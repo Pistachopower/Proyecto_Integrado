@@ -1,5 +1,13 @@
 Django~=5.1.1
-djangorestframework~=3.14.0
+
+#Se cambia esto para que DRF funcione bien la opcion del logout y evitar el error de Method Not Allowed (GET): /api-auth/logout/
+#djangorestframework~=3.14.0
+
+
+djangorestframework~=3.15.2
+
+
+
 django-cors-headers~=4.3.1
 django-filter~=24.3 #crear filtros en la web
 pillow~=12.0.0 #imagen
